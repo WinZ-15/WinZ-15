@@ -5,12 +5,11 @@ Bachelor of Information Technology (BIT) student at Informatics College Pokhara,
 I am passionate about software development and enjoy building practical desktop and web applications that solve real-world problems. My interests include web development, database systems, UI/UX design, and software engineering.
 
 ## Technical Skills
-
 <table>
 <tr>
-<td valign="top">
+<td valign="top" width="33%">
 
-### Programming Languages
+### Languages
 
 - Python
 - Java
@@ -19,9 +18,9 @@ I am passionate about software development and enjoy building practical desktop 
 
 </td>
 
-<td valign="top">
+<td valign="top" width="33%">
 
-### Tools & Technologies
+### Tools
 
 - Git
 - GitHub
@@ -30,9 +29,9 @@ I am passionate about software development and enjoy building practical desktop 
 
 </td>
 
-<td valign="top">
+<td valign="top" width="33%">
 
-### Frontend Development
+### Frontend
 
 - React
 - HTML
@@ -42,10 +41,12 @@ I am passionate about software development and enjoy building practical desktop 
 </td>
 </tr>
 
+<tr><td colspan="3"><br></td></tr>
+
 <tr>
 <td valign="top">
 
-### Backend Development
+### Backend
 
 - Django
 - ASP.NET
@@ -64,15 +65,15 @@ I am passionate about software development and enjoy building practical desktop 
 
 <td valign="top">
 
-### Other Interests
+### Interests
 
 - UI/UX Design
 - Software Engineering
+- Web Development
 
 </td>
 </tr>
 </table>
-
 ## Projects
 
 ### BikeCare
