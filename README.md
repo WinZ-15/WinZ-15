@@ -1,16 +1,66 @@
-## Hi there 👋
+# Prasun Man Buddhacharya
 
-<!--
-**WinZ-15/WinZ-15** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Bachelor of Information Technology (BIT) student at Informatics College Pokhara, affiliated with London Metropolitan University.
 
-Here are some ideas to get you started:
+I am passionate about software development and enjoy building practical desktop and web applications that solve real-world problems. My interests include web development, database systems, UI/UX design, and software engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+
+**Programming Languages**
+- Python
+- Java
+- JavaScript
+- SQL
+
+**Frontend Development**
+- React
+- HTML
+- CSS
+
+**Backend Development**
+- Django
+
+**Databases**
+- PostgreSQL
+- MySQL
+- Oracle SQL
+
+**Tools & Technologies**
+- Git
+- GitHub
+- VS Code
+- PyInstaller
+- CustomTkinter
+
+## Projects
+
+### BikeCare
+A web-based bike service management system developed using React, Django, and PostgreSQL.
+
+### Local Rent Tracker
+A desktop application for managing tenant records and tracking rent payments.
+
+### Big Digital LabelPro
+A desktop application for creating and printing product labels and price tags in A6 format.
+
+### MTracker
+A desktop application for organizing and managing manhwa collections and reading links.
+
+## Current Learning Goals
+
+- Advanced React Development
+- Django REST Framework
+- PostgreSQL Database Design
+- Software Architecture and Design Patterns
+
+## Education
+
+**Bachelor of Information Technology (BIT)**  
+Informatics College Pokhara  
+Affiliated with London Metropolitan University
+
+## Contact
+
+Location: Pokhara, Nepal
+
+GitHub: https://github.com/WinZ-15
