@@ -70,10 +70,7 @@ I am passionate about software development and enjoy building practical desktop 
 - Software Development
 - Web Development
 - UI/UX Design
-- Database Systems
 - Machine Learning
-- Problem Solving
-
 </td>
 </tr>
 </table>
