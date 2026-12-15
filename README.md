@@ -7,7 +7,7 @@ I am passionate about software development and enjoy building practical desktop 
 ## Technical Skills
 <table>
 <tr>
-<td valign="top" width="33%">
+<td valign="top" width="30%">
 
 ### Languages
 
@@ -18,7 +18,7 @@ I am passionate about software development and enjoy building practical desktop 
 
 </td>
 
-<td valign="top" width="33%">
+<td valign="top" width="30%">
 
 ### Tools
 
@@ -29,7 +29,7 @@ I am passionate about software development and enjoy building practical desktop 
 
 </td>
 
-<td valign="top" width="33%">
+<td valign="top" width="40%">
 
 ### Frontend
 
@@ -67,13 +67,17 @@ I am passionate about software development and enjoy building practical desktop 
 
 ### Interests
 
-- UI/UX Design
-- Software Engineering
+- Software Development
 - Web Development
+- UI/UX Design
+- Database Systems
+- Machine Learning
+- Problem Solving
 
 </td>
 </tr>
 </table>
+
 ## Projects
 
 ### BikeCare
