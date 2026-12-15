@@ -6,16 +6,72 @@ I am passionate about software development and enjoy building practical desktop 
 
 ## Technical Skills
 
-Programming Languages   Tools & Technologies   Frontend Development
-Python                  Git                    React
-Java                    GitHub                 HTML
-JavaScript              VS Code                CSS
-SQL                     PyInstaller            Bootstrap
+<table>
+<tr>
+<td valign="top">
 
-Backend Development     Databases              Other Interests
-Django                  PostgreSQL             UI/UX Design
-ASP.NET                 MySQL                  Software Engineering
-                         Oracle SQL
+### Programming Languages
+
+- Python
+- Java
+- JavaScript
+- SQL
+
+</td>
+
+<td valign="top">
+
+### Tools & Technologies
+
+- Git
+- GitHub
+- VS Code
+- PyInstaller
+
+</td>
+
+<td valign="top">
+
+### Frontend Development
+
+- React
+- HTML
+- CSS
+- Bootstrap
+
+</td>
+</tr>
+
+<tr>
+<td valign="top">
+
+### Backend Development
+
+- Django
+- ASP.NET
+
+</td>
+
+<td valign="top">
+
+### Databases
+
+- PostgreSQL
+- MySQL
+- Oracle SQL
+
+</td>
+
+<td valign="top">
+
+### Other Interests
+
+- UI/UX Design
+- Software Engineering
+
+</td>
+</tr>
+</table>
 
 ## Projects
 
